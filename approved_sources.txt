@@ -1,0 +1,14 @@
+law.justia.com
+deathpenaltyinfo.org
+naacpldf.org
+themarshallproject.org
+supremecourt.gov
+.gov
+law.*.edu
+courts.*.gov
+caselaw.findlaw.com
+scholar.google.com
+law.cornell.edu
+oyez.org
+courtlistener.com
+aclu.org

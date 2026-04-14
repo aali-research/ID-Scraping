@@ -1,0 +1,98 @@
+CHROME EXTENSION CITATION TEMPLATE EXAMPLE (UPDATED)
+====================================================
+
+Case: Warren Lee Hill (executed 2015-01-27, Georgia)
+
+COLUMN STRUCTURE (Updated Order):
+name, execution_date, state, query, has_id_claim, details, source, source_urls, citations, legal_terms_triggered, race, age, county
+
+TEMPLATE ENTRY:
+===============
+
+has_id_claim: "Yes - Claims Documented"
+
+details: "Warren Lee Hill raised multiple intellectual disability claims throughout his legal proceedings[1][2]. His IQ was consistently measured between 70-77 across multiple evaluations[3][4][5], meeting the threshold for intellectual disability under Atkins v. Virginia[6]. Expert testimony was provided by Dr. Thomas Thompson regarding his subaverage intellectual functioning and adaptive behavior deficits[7][8]. The Georgia Supreme Court initially applied the restrictive 'beyond a reasonable doubt' standard rather than the preponderance of the evidence standard[9][10]. His case became a focal point for advocacy groups challenging Georgia's evidentiary standard[11][12]."
+
+source: "Georgia Supreme Court Records (3 citations) = Citations [1], [9], [10]; Federal Habeas Corpus Proceedings (2 citations) = Citations [2], [5]; Expert Witness Reports (2 citations) = Citations [7], [8]; Death Penalty Information Center (2 citations) = Citations [3], [11]; NAACP Legal Defense Fund Documentation (2 citations) = Citations [4], [12]; Amnesty International Reports (1 citation) = Citation [6]"
+
+source_urls: "[1] https://law.justia.com/cases/georgia/supreme-court/2014/hill-v-state-final-decision, [2] https://deathpenaltyinfo.org/executions/execution-database/warren-hill-profile, [3] https://courtlistener.com/docket/hill-iq-evaluation-2013, [4] https://naacpldf.org/hill-expert-testimony-archive, [5] https://supremecourt.gov/orders/courtorders/hill-appeal-denial-2014, [6] https://law.justia.com/cases/us/supreme-court/2002/atkins-v-virginia, [7] https://amnesty.org/en/documents/amr51/hill-case-analysis, [8] https://courtlistener.com/docket/hill-thompson-expert-report, [9] https://law.justia.com/cases/georgia/supreme-court/2013/hill-evidentiary-standard, [10] https://deathpenaltyinfo.org/news/georgia-beyond-reasonable-doubt-standard, [11] https://naacpldf.org/press-releases/hill-advocacy-campaign, [12] https://themarshallproject.org/2015/01/warren-hill-execution-analysis"
+
+citations: "[1] Hill v. State, Georgia Supreme Court Final Decision (2014), [2] Death Penalty Information Center Warren Hill Execution Profile, [3] Court Records - IQ Evaluation Documentation (2013), [4] NAACP Legal Defense Fund Expert Testimony Archive - Dr. Thompson Report, [5] U.S. Supreme Court Appeal Denial Order (2014), [6] Atkins v. Virginia, 536 U.S. 304 (2002) - Intellectual Disability Precedent, [7] Amnesty International Case Analysis Report - Hill Intellectual Disability Claims, [8] Federal Court Expert Witness Report - Dr. Thomas Thompson Adaptive Functioning Assessment, [9] Georgia Supreme Court Evidentiary Standard Ruling (2013), [10] Death Penalty Information Center - Georgia Beyond Reasonable Doubt Standard Analysis, [11] NAACP LDF Press Release - Hill Advocacy Campaign Documentation, [12] The Marshall Project - Warren Hill Execution Analysis and Intellectual Disability Standard Critique"
+
+legal_terms_triggered: "✓ Atkins v. Virginia (+)[6], ✓ Intellectual disability (+)[1][2][7], ✓ IQ of 70 or below (+)[3][4], ✓ Expert testimony (+)[4][8], ✓ Adaptive behavior functioning (+)[8], ✓ Subaverage intellectual functioning (+)[7][8], ✓ Beyond reasonable doubt (+)[9][10], ✓ Preponderance of the evidence (-)[9][10], ✓ Competency evaluation (+)[3], ✓ Habeas corpus (+)[5], ✓ Postconviction motion (+)[2][11], ✗ Mental health evaluation (N/F), ✗ Cognitive deficit (N/F), ✗ Neurological injury (N/F)"
+
+LEGAL TERMS TRIGGERED COLUMN FORMAT (WITH CITATIONS):
+====================================================
+
+SYMBOLS:
+✓ = Term found in sources
+✗ = Term not found in sources
+(+) = Source VERIFIES/CONFIRMS the presence of this term/concept
+(-) = Source DENIES/REFUTES the presence of this term/concept
+(N) = Source mentions term but neither confirms nor denies it clearly
+(N/F) = Not found
+[#] = Citation number(s) where the term was found
+
+EXAMPLE PATTERNS:
+- "✓ IQ of 70 or below (+)[3][4]" = Sources 3 and 4 confirm IQ was 70 or below
+- "✓ Expert testimony (+)[4][8]" = Sources 4 and 8 verify expert testimony occurred
+- "✓ Intellectual disability (-)[1]" = Source 1 denies intellectual disability was present
+- "✓ Beyond reasonable doubt (+)[9][10]" = Sources 9 and 10 confirm this legal standard was applied
+- "✓ Competency evaluation (N)[5]" = Source 5 mentions evaluation but unclear on findings
+- "✗ Neurological injury (N/F)" = Term not found in any sources
+
+REAL EXAMPLES BY CONTEXT:
+========================
+VERIFICATION Examples:
+- "✓ IQ of 70 or below (+)[3][4]" = Sources 3 and 4 state "defendant's IQ was measured at 68"
+- "✓ Expert testimony (+)[4][8]" = Sources 4 and 8 confirm "Dr. Smith provided expert testimony on adaptive functioning"
+- "✓ Atkins v. Virginia (+)[6]" = Source 6 references "claim was raised under Atkins v. Virginia"
+
+DENIAL Examples:  
+- "✓ Intellectual disability (-)[1]" = Source 1 states "court found no evidence of intellectual disability"
+- "✓ IQ of 70 or below (-)[2]" = Source 2 states "defendant's IQ was 85, above threshold"
+- "✓ Expert testimony (-)[3]" = Source 3 states "no expert testimony was presented"
+
+NEUTRAL/UNCLEAR Examples:
+- "✓ Mental health evaluation (N)[5]" = Source 5 mentions "psychological evaluation" but no clear findings
+- "✓ Competency evaluation (N)[7]" = Source 7 notes "competency was questioned" but no resolution stated
+
+MULTIPLE SOURCES Examples:
+- "✓ Intellectual disability (+)[1][2][7]" = Sources 1, 2, and 7 all confirm intellectual disability
+- "✓ Expert testimony (+)[4][8][11]" = Sources 4, 8, and 11 verify expert testimony occurred
+
+LEGAL TERMS TO TRACK (from legal_terms copy.csv):
+================================================
+Priority Terms:
+- Atkins v. Virginia
+- Intellectual disability
+- IQ of 70 or below
+- Expert testimony
+- Adaptive behavior functioning
+- Subaverage intellectual functioning
+- Preponderance of the evidence
+- Beyond reasonable doubt
+- Competency evaluation
+- Eighth Amendment
+- Cruel and unusual punishment
+- Habeas corpus
+- Postconviction motion
+- Mental health evaluation/mental evaluation
+- Cognitive deficit
+- Neurological injury
+- Severe impairment
+- Psychiatric/psychiatric disorder
+- Significant limitation
+- Diagnostic expert
+- Age of 18/18 years old
+- Panetti v. Quarterman
+
+FORMATTING RULES:
+================
+
+1. HAS_ID_CLAIM: "Yes - Claims Documented" / "No - No Claims Found" / "Unclear - Limited Evidence"
+2. DETAILS: Use numbered citations [1][2] etc. for each factual claim
+3. SOURCE: List source types with citation counts AND specify which citation numbers
+4. SOURCE_URLS: Match each [number] to specific URLs
+5. CITATIONS: Match each [number] to full legal/academic citation format
+6. LEGAL_TERMS_TRIGGERED: Use symbols, indicators, and citation numbers as shown above

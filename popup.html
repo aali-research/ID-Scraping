@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="header">
+        <h2>ID Scraper 3.0</h2>
+        <p>Legal Research Tool - Atkins Claims</p>
+    </div>
+
+    <div class="file-upload">
+        <label for="csvFile">Upload CSV File:</label>
+        <input type="file" id="csvFile" accept=".csv" />
+    </div>
+
+    <div class="phase-section" id="phase1Section">
+        <h3>Phase 1: Broad Query Search</h3>
+        <div class="progress-bar">
+            <div class="progress-fill" id="phase1Progress" style="width: 0%"></div>
+        </div>
+        <div class="stats">
+            <span id="phase1Stats">0/0 cases processed</span>
+            <span id="phase1Time">--:--</span>
+        </div>
+        <div class="current-case" id="phase1Current">Ready to start</div>
+        <div class="status" id="phase1Status">Upload CSV file to begin</div>
+    </div>
+
+    <div class="phase-section" id="phase2Section">
+        <h3>Phase 2: Focused Atkins Search</h3>
+        <div class="progress-bar">
+            <div class="progress-fill" id="phase2Progress" style="width: 0%"></div>
+        </div>
+        <div class="stats">
+            <span id="phase2Stats">0/0 cases processed</span>
+            <span id="phase2Time">--:--</span>
+        </div>
+        <div class="current-case" id="phase2Current">Waiting for Phase 1</div>
+        <div class="status" id="phase2Status">Will start after Phase 1 completion</div>
+    </div>
+
+    <div class="controls">
+        <button id="startBtn" disabled>Start Research</button>
+        <button id="pauseBtn" disabled>Pause</button>
+        <button id="stopBtn" disabled>Stop</button>
+        <button id="downloadBtn" disabled>Download Results</button>
+    </div>
+
+    <div class="status" id="generalStatus">
+        <strong>Ready:</strong> Upload a CSV file to begin legal research
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
